@@ -7,3 +7,7 @@ Here I will upload any required documentation to help with the environment setup
 
 - [Pre-requisites](../wiki/Pre-requisites)
 - [Ansible folder and file structure](../wiki/Ansible-Structure---Folder-and-Files)
+
+Text Editors
+[Atom](../Atom)
+[Microsoft Visual Studio Code](../wiki/Microsoft-Visual-Studio-Code)

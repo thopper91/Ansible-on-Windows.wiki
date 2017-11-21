@@ -9,7 +9,7 @@ Here I will upload any required documentation to help with the environment setup
 
 [Ansible folder and file structure](../wiki/Ansible-Structure---Folder-and-Files)
 
-Text Editors
+_**Text Editors**_
 
 [Atom](../Atom)
 

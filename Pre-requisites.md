@@ -1,6 +1,6 @@
-<img src="https://blogs.missouristate.edu/cio/files/2016/06/ansible-logo.png" width="200"/>
-<img src="https://www.famouslogos.us/images/linux-logo.jpg" width="200"/>
-<img src="http://ncmedia.azureedge.net/ncmedia/2014/10/Windows_logo_Cyan_rgb_D.png" width="400"/>
+<img src="https://blogs.missouristate.edu/cio/files/2016/06/ansible-logo.png" width="150"/>
+<img src="https://www.famouslogos.us/images/linux-logo.jpg" width="150"/>
+<img src="http://ncmedia.azureedge.net/ncmedia/2014/10/Windows_logo_Cyan_rgb_D.png" width="300"/>
 
 
 # Pre-requisites

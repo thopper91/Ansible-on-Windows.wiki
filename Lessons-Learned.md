@@ -1,3 +1,6 @@
+<img src="http://philmckinney.com/wp-content/uploads/2016/06/AdobeStock_87364193-760x507.jpeg" width="200"/>
+<img src="http://connectedprincipals.com/wp-content/uploads/2012/09/lessons-learned-in-project-management.png" centre="true" width="200"<br>
+
 In here, I have logged all items that went wrong when using Ansible to automate tasks on a Windows host. 
 
 ## Windows Host Groups

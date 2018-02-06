@@ -8,3 +8,5 @@ Here I will upload any required documentation to help with the environment setup
 [Pre-requisites](../wiki/Pre-requisites)
 
 [Ansible folder and file structure](../wiki/Ansible-Structure---Folder-and-Files)
+
+[Lessons Learned](../wiki/Lessons-Learned)

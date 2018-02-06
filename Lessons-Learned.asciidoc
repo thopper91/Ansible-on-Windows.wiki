@@ -1,4 +1,19 @@
-<img src="https://www.famouslogos.us/images/linux-logo.jpg" width="150"/>
+In here, I have logged all items that went wrong when using Ansible to automate tasks on a Windows host. 
 
-<img src="https://foragerfunds.com/wp-content/uploads/2015/12/Dollarphotoclub_90033940.jpg" width="150"/>
+- [Windows Hosts Groups](#windows-host-groups)
 
+## Windows Host Groups
+
+## User details
+
+## SSH & Kerberos errors
+### SSH error
+Now if the Ansible flags an SSH error when executing the playbook like this: ```$ ansible-playbook playbook.yml``` then the main reason is because it doesn't actually know who you are. Ok here me out! Yes, in your group_vars file you have defined your ansible_password but this still will not ALWAYS allow you to successfully run the task. Now to overcome this issue and something that could be useful on a more security level, is to get the Developer to run the playbook like this: ```$ ansible-playbook -i ./inventory/HOSTNAME FILENAME.yml --ask-pass``` with hostname being the inventory file and playbook.yml being your file you want to execute.
+
+So now we have ran this command, Ansible will flag for you to input the SSH password, remembering this is the password to get into the Windows Host machine. Once inputted and pressed enter, Ansible should successfully complete the tasks you outlined in your playbook...that's if the code is correct ;) 
+
+### Kerberos error
+When a Kerberos error arises, I found that the resolution was a very simple one to do and this is essentially how you execute the playbook. I suppose the first thing to do is use kinit to ensure its running: ```$ kinit hoppert@DOMAIN```. This will flag if Kerberos is acutally up and running. If it is not, then you will need to reinstall the tool. 
+
+
+## Run Playbook

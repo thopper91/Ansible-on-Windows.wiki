@@ -1,3 +1,0 @@
-- [Sidebar 1](../wiki/Pre-requisites)
-  - Sidebar 1.1
-- Sidebar 2

@@ -5,8 +5,8 @@
 Welcome to the Ansible-on-Windows wiki!
 Here I will upload any required documentation to help with the environment setup and so forth
 
-[Pre-requisites](../wiki/Pre-requisites)
+* [Pre-requisites](../wiki/Pre-requisites)
 
-[Ansible folder and file structure](../wiki/Ansible-Structure---Folder-and-Files)
+* [Ansible folder and file structure](../wiki/Ansible-Structure---Folder-and-Files)
 
-[Lessons Learned](../wiki/Lessons-Learned)
+* [Lessons Learned](../wiki/Lessons-Learned)
